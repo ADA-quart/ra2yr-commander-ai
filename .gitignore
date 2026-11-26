@@ -1,0 +1,45 @@
+# Local game installs, engine binaries and instance clones (not part of the source archive)
+/game/
+/ra2yr
+/spawner
+/pid
+/.qoder-credits/
+/ai/.venv/
+/ai/instances/
+/ai/vendor/
+/ai/game_ai1/
+/ai/openra/
+/ai/backup-20260917/
+/ai/logs/
+/ai/probe_dll/
+/ai/brain/
+/ai/gpu_sim/
+/ai/injector/
+/ai/nominimize/
+/ai/train/
+
+# Original game data (EA assets, keep locally; derived tables in ai/data stay)
+/ai/data/rulesmd.ini
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Screenshots
+*.png
+
+# Training artifacts under runs: keep scripts/docs, drop weights, logs and dumps
+/ai/runs/**
+!/ai/runs/**/
+!/ai/runs/*.py
+!/ai/runs/*.sh
+!/ai/runs/*.md
+!/ai/runs/**/*.py
+!/ai/runs/**/*.sh
+!/ai/runs/**/*.md
+
+# Nested OpenRA reference clone (already archived by its own upstream)
+/ai/runs/_ref_openra/
+
+# Model weights: kept locally (GitHub is for the source archive)
+/ai/models/
