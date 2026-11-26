@@ -42,5 +42,7 @@ environment; none of that is distributable.
 
 ## License / provenance
 
-No license granted for the code; it is published as a private archive. Game-related names and
-assets belong to their respective owners.
+The source code in this repository is released under the [MIT License](LICENSE).
+Original game assets (Red Alert 2 / Yuri's Revenge) are not included; game names,
+assets and derived game facts remain the property of their respective owners, and
+this license grants no rights to them. Provided as-is, without warranty.
